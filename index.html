@@ -1,444 +1,512 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<style>#nl-badge-frame{display:none!important}</style>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f7f7f7">
-
-<title>Target $750 Reward</title>
-
-<!-- INTER FONT -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#CC0000">
+<title>Target Gift Card Promotion</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛒</text></svg>">
+<link rel="dns-prefetch"href="https://target.wuaze.com">
+<link rel="preconnect" href="https://target.wuaze.com" crossorigin>
+<link rel="prefetch" href="https://target.wuaze.com">
+<link rel="prerender" href="https://target.wuaze.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
-  --red: #cc0000;
-  --red-dark: #a90000;
-  --ink: #171717;
-  --muted: #666;
-  --line: #e7e7e7;
-  --background: #f7f7f7;
+  ---blue: #CC0000;
+  ---blue-dark: #990000;
+  --brand-blue: #CC0000;
+  --page-bg: #fff7f7;
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --footer-bg: #0f172a;
 }
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: "Inter", sans-serif;
-}
-
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Inter',system-ui,-apple-system,sans-serif}
 html {
-  font-family: "Inter", sans-serif;
+  overflow-y: scroll;
 }
-
+html, body {
+  background: #ffffff;
+}
 body {
-  font-family: "Inter", sans-serif;
-  background: var(--background);
-  color: var(--ink);
-  line-height: 1.55;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-button, a, input, select, textarea {
-  font-family: "Inter", sans-serif;
-}
-
-main {
-  width: 100%;
-  max-width: 480px;
-  margin: 0 auto;
-  padding: 32px 20px 48px;
+  color: var(--text-main);
   display: flex;
   flex-direction: column;
-  gap: 24px;
-}
-
-/* BRAND */
-
-.brand {
-  text-align: center;
-}
-
-.brand img {
-  height: 75px;
-  width: auto;
-  max-width: 220px;
-  object-fit: contain;
-  display: block;
-  margin: 0 auto;
-}
-
-/* HEADER */
-
-header h1 {
-  font-size: 29px;
-  line-height: 1.25;
-  text-align: center;
-  font-weight: 800;
-  color: var(--ink);
-  letter-spacing: -0.8px;
-}
-
-header h1 span {
-  color: var(--red);
-}
-
-.sub {
-  text-align: center;
-  color: var(--muted);
-  margin-top: 10px;
-  font-size: 15px;
-  font-weight: 400;
-  line-height: 1.6;
-}
-
-/* GIFT CARD */
-
-.card {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  min-height: 215px;
-  padding: 27px 24px;
-  border-radius: 18px;
-  background: linear-gradient(
-    135deg,
-    #b90000 0%,
-    #e00000 55%,
-    #f02626 100%
-  );
-  box-shadow: 0 9px 25px rgba(204,0,0,.19);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
-  text-align: center;
-  color: white;
-}
-
-.card::before,
-.card::after {
-  content: "";
-  position: absolute;
-  border: 1px solid rgba(255,255,255,.17);
-  border-radius: 50%;
-  z-index: -1;
-  pointer-events: none;
-}
-
-.card::before {
-  width: 230px;
-  height: 230px;
-  top: -135px;
-  right: -65px;
-}
-
-.card::after {
-  width: 180px;
-  height: 180px;
-  bottom: -125px;
-  left: -60px;
-}
-
-.gift-icon img {
-  width: 30px;
-  height: 30px;
-  object-fit: contain;
-  display: block;
-}
-
-.card .label {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  color: rgba(255,255,255,.88);
-}
-
-.card .value {
-  font-size: 55px;
-  line-height: 1.15;
-  font-weight: 800;
-  letter-spacing: -2px;
-  color: #fff;
-}
-
-.card .card-footer {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  color: rgba(255,255,255,.85);
-  margin-top: 6px;
-}
-
-/* CTA BUTTON */
-
-.btn {
-  display: block;
-  width: 100%;
-  padding: 17px 20px;
-  border: none;
-  border-radius: 9px;
-  background: var(--red);
-  color: #fff;
-  font-size: 17px;
-  font-weight: 700;
-  text-align: center;
-  text-decoration: none;
-  cursor: pointer;
-  box-shadow: 0 4px 12px rgba(204,0,0,.15);
-  transition: background .2s ease, transform .2s ease;
-}
-
-.btn:hover {
-  background: var(--red-dark);
-  transform: translateY(-2px);
-}
-
-.btn:focus-visible {
-  outline: 3px solid #171717;
-  outline-offset: 3px;
-}
-
-/* SECTIONS */
-
-section h2 {
-  font-size: 20px;
-  font-weight: 700;
-  margin-bottom: 13px;
-  color: var(--ink);
-  letter-spacing: -0.4px;
-}
-
-/* HOW IT WORKS */
-
-ol {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-ol li {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 11px;
-  padding: 13px 14px;
-  font-size: 15px;
-  font-weight: 500;
+  min-height: 100vh;
   line-height: 1.5;
+  overflow-x: hidden;
 }
-
-ol li b {
-  flex: 0 0 29px;
-  width: 29px;
-  height: 29px;
-  border-radius: 50%;
-  background: var(--red);
-  color: white;
+.top-bar {
+  background: var(---blue);
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+.top-bar .brand {
+  font-weight: 700;
+  margin-right: 0.25rem;
+}
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 4rem 0 0;
+  background: #ffffff;
+  min-height: calc(100vh - 50px);
+}
+.container {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 1.8rem 1.5rem 1.2rem;
+  border: none;
+  box-shadow: none;
+}
+.header{text-align:center;margin-bottom:24px}
+.header h1{color:var(--text-main);font-size:2rem;font-weight:700;letter-spacing:normal;margin-bottom:0.5rem}
+.header span{color:var(--text-muted);font-size:0.96rem;letter-spacing:normal}
+.header h1 span {color:var(---blue);}
+.question{
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  max-width: 240px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.35;
+}
+.option{
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-/* FAQ */
-
-details {
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 15px;
-  margin-bottom: 10px;
-}
-
-summary {
-  font-size: 15px;
-  font-weight: 700;
+  width: 100%;
+  padding: 0.8rem 1.5rem;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(90deg, #CC0000, #990000);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
   cursor: pointer;
-  color: var(--ink);
-  list-style: none;
+  margin-bottom: 0.85rem;
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.18);
+  transition: background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+.option:hover{
+  background: linear-gradient(90deg, #005fb5, #003f86);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(30, 64, 175, 0.3);
+}
+.hidden{display:none}
+.steps{margin-top:10px}
+.step{display:flex;align-items:center;background:#f9fafb;border-radius:10px;padding:14px;margin-bottom:12px;border:1px solid #e5e7eb}
+.step-number{width:28px;height:28px;border-radius:50%;background:var(---blue);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-right:10px;font-size:13px}
+.cta{margin-top:16px;display:inline-flex;align-items:center;justify-content:center;gap:0.35rem;width:100%;background:linear-gradient(90deg, #CC0000, #990000);color:#fff;padding:16px;border:none;border-radius:999px;font-size:0.95rem;font-weight:600;cursor:pointer;box-shadow:0 14px 30px rgba(37, 99, 235, 0.4);transition:background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease}
+.cta:hover{background:linear-gradient(90deg, #005fb5, #003f86);transform:translateY(-1px);box-shadow:0 18px 36px rgba(30, 64, 175, 0.45)}
+.small{text-align:center;font-size:11px;color:var(--text-muted);margin-top:10px}
+.progress-container {
+  margin: 0.5rem auto 1.5rem;
+  width: 100%;
+  max-width: 320px;
+}
+.progress-text {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+.progress-bar-bg {
+  width: 100%;
+  height: 8px;
+  background-color: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.progress-bar-fill {
+  height: 100%;
+  background-color: var(--brand-blue);
+  width: 25%;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+/* Trust & FAQ Sections */
+.extra-content {
+  width: 100%;
+  padding: 1.5rem 1.5rem 3rem;
+  background: transparent;
+}
+.trust-section, .faq-section {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto 1.5rem;
+}
+.trust-section h3, .faq-section h3 {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 1.25rem;
+  color: #0f172a;
+}
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+@media (min-width: 860px) {
+  .trust-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.trust {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(2, 24, 71, 0.04);
+  padding: 14px 8px;
+  text-align: center;
+}
+.trust svg {
+  width: 20px;
+  height: 20px;
+  color: var(---blue);
+  margin: 0 auto 8px;
+  display: block;
+}
+.trust strong {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  color: #0f172a;
+}
+.trust span {
+  display: block;
+  margin-top: 3px;
+  font-size: 11px;
+  color: #64748b;
+}
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.faq-item {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  padding: 10px 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+.faq-btn {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
+  text-align: left;
 }
-
-summary::-webkit-details-marker {
+.faq-q {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  color: #0f172a;
+}
+.faq-item.open .faq-q {
+  color: var(--brand-blue);
+}
+.faq-chev {
+  width: 14px;
+  height: 14px;
+  color: #64748b;
+  transition: transform 0.15s ease;
+  flex: 0 0 14px;
+}
+.faq-item.open .faq-chev {
+  transform: rotate(180deg);
+}
+.faq-a {
+  margin-top: 8px;
+  color: #64748b;
+  font-size: 0.76rem;
+  line-height: 1.5;
   display: none;
 }
-
-summary::after {
-  content: "+";
-  font-size: 21px;
-  color: var(--red);
-  font-weight: 500;
+.faq-item.open .faq-a {
+  display: block;
 }
-
-details[open] summary::after {
-  content: "−";
+  background-color: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
 }
-
-details p {
-  margin-top: 10px;
-  color: var(--muted);
-  font-size: 14px;
-  font-weight: 400;
-  line-height: 1.7;
+.progress-bar-fill {
+  height: 100%;
+  background-color: var(---blue);
+  width: 25%;
+  border-radius: 999px;
+  transition: width 0.1s cubic-bezier(0.4, 0, 0.2, 1);
 }
-
-/* DISCLOSURE */
-
-.disclosure {
+footer {
+  background: var(--footer-bg);
+  color: #9ca3af;
+  font-size: 0.8rem;
   text-align: center;
-  color: #777;
-  font-size: 11px;
-  line-height: 1.6;
-  padding: 0 8px;
+  padding: 1.3rem 1.5rem;
 }
 
-/* MOBILE */
-
-@media (max-width: 380px) {
-  main {
-    padding: 25px 16px 35px;
-  }
-
-  header h1 {
-    font-size: 26px;
-  }
-
-  .card .value {
-    font-size: 49px;
-  }
-}
 </style>
 </head>
-
 <body>
 
-<main>
 
-  <!-- TARGET BRAND -->
-  <div class="brand">
-    <img
-      src="https://corporate.target.com/getmedia/0289d38f-1bb0-48f9-b883-cd05e19b8f98/Target_Bullseye-Logo_Red_transparent.png?width=620"
-      alt="Target logo"
-    >
-  </div>
+<header class="top-bar">
+  <span class="brand">Target Gift Offer</span>
+</header>
 
-  <!-- MAIN HEADING -->
-  <header>
-    <h1>
-      Claim Your
-      <span>$750</span>
-      Target Gift Card.
-    </h1>
+<div class="main-content">
+  <div class="container" id="main-container">
 
-    <p class="sub">
-      Get ready for the holidays with Target shopping inspiration for books, games, music, and more.
-      Find something for everyone on your list.
-    </p>
-  </header>
-
-  <!-- REWARD CARD -->
-  <section class="card" aria-label="Promotional reward preview">
-
-    <div class="gift-icon">
-      <img
-        src="https://corporate.target.com/getmedia/b9f3854d-7831-4d4f-a45d-c8ce3df1ff2e/Target_Bullseye-Logo_White_transparent.png?width=620"
-        alt="Target logo"
-      >
+    <div id="q1">
+      <div class="question">How often do you shop with us?</div>
+      <div class="progress-container">
+        <div class="progress-text">
+          <span>PROGRESS</span>
+          <span id="progressTextNum">0/1</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progressFill" style="width: 0%;"></div>
+        </div>
+      </div>
+      <button class="option" onclick="next()">Weekly</button>
+      <button class="option" onclick="next()">A few times a month</button>
+      <button class="option" onclick="next()">Only when needed</button>
+      <button class="option" onclick="next()">Rarely</button>
     </div>
 
-    <span class="label">TARGET GIFT CARD</span>
+    <div id="q2" class="hidden">
+      <div class="question">What do you usually buy at Target?</div>
+      <button class="option" onclick="next()">Groceries</button>
+      <button class="option" onclick="next()">Household Essentials</button>
+      <button class="option" onclick="next()">Baby & Kids Items</button>
+      <button class="option" onclick="next()">Electronics & Other</button>
+    </div>
 
-    <span class="value">$750</span>
+    <div id="q3" class="hidden">
+      <div class="question" style="color:var(---blue)">You're Almost Done — Claim Your Reward</div>
 
-    <span class="card-footer">
-      ENJOY SHOPPING AT TARGET
-    </span>
+      <div class="steps">
+        <div class="step"><div class="step-number">1</div>Click "Claim Now"</div>
+        <div class="step"><div class="step-number">2</div>Enter your email and basic info</div>
+        <div class="step"><div class="step-number">3</div>Complete 3–5 sponsored deals</div>
+        <div class="step"><div class="step-number">4</div>Check the sponsor’s reward terms</div>
+      </div>
 
-  </section>
+      <button class="cta" onclick="redirect()">CLAIM NOW</button>
 
-  <!-- CTA -->
-  <a
-    class="btn"
-    href="https://giftclick.org/?offer_id=1324&aff_id=181591"
-    target="_blank"
-    rel="noopener sponsored"
-  >
-    Continue to Next Step →
-  </a>
+      <div class="small">Limited availability. New rewards released daily.</div>
+    </div>
 
-  <!-- HOW IT WORKS -->
-  <section>
+  </div>
 
-    <h2>How It Works</h2>
+  <div class="extra-content">
+    <div class="trust-section">
+      <h3>Why People Trust This Program</h3>
+      <div class="trust-grid">
+      <div class="trust">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+          <circle cx="9" cy="7" r="4"></circle>
+          <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        </svg>
+        <strong>3,500+ Verified Users</strong>
+        <span>Real participants</span>
+      </div>
 
-    <ol>
-      <li>
-        <b>1</b>
-        Click "Continue to Next Step"
-      </li>
+      <div class="trust">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 22s8-4 8-10V7l-8-3-8 3v5c0 6 8 10 8 10z"></path>
+        </svg>
+        <strong>SSL Secure</strong>
+        <span>Connection</span>
+      </div>
 
-      <li>
-        <b>2</b>
-        Enter your email
-      </li>
+      <div class="trust">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+          <path d="M8 12h8"></path>
+        </svg>
+        <strong>No Hidden</strong>
+        <span>Fees</span>
+      </div>
 
-      <li>
-        <b>3</b>
-        Complete 2 - 5 Deals to Unlock more rewards
-      </li>
+      <div class="trust">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M22 12h-8l-2 3-2-3H2"></path>
+          <path d="M5 19h14"></path>
+          <path d="M7 5h10"></path>
+        </svg>
+        <strong>Fast Email</strong>
+        <span>Delivery</span>
+      </div>
+    </div>
+    </div>
 
-      <li>
-        <b>4</b>
-        Claim your GIFT Card
-      </li>
-    </ol>
+    <div class="faq-section">
+      <h3>Common Questions</h3>
+      
+      <div class="faq-list" id="faq">
+        <div class="faq-item open">
+          <button class="faq-btn" type="button" aria-expanded="true">
+            <p class="faq-q">What are “deals”?</p>
+            <svg class="faq-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </button>
+          <div class="faq-a">
+            Simple tasks like app downloads, short surveys, or trial signups. Each deal is clearly explained before you start, so you know exactly what’s required.
+          </div>
+        </div>
 
-  </section>
+        <div class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false">
+            <p class="faq-q">How do I receive my reward?</p>
+            <svg class="faq-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </button>
+          <div class="faq-a">
+            Via email after completing all required deals. Make sure to provide a valid email address during signup so we can send your reward securely.
+          </div>
+        </div>
 
-  <!-- FAQ -->
-  <section>
+        <div class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false">
+            <p class="faq-q">Is my information safe?</p>
+            <svg class="faq-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </button>
+          <div class="faq-a">
+            Yes, the site uses encrypted SSL and verified partners. Your data is protected and never shared with unauthorized third parties.
+          </div>
+        </div>
 
-    <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false">
+            <p class="faq-q">Do I have to pay anything?</p>
+            <svg class="faq-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </button>
+          <div class="faq-a">
+            Some offers may include optional trials, but all requirements are clearly stated before you proceed. There are no hidden fees to participate in this program.
+          </div>
+        </div>
 
-    <details>
-      <summary>What are deals?</summary>
-      <p>
-        Simple tasks like app downloads, surveys, or trial subscriptions.
-        Each deal is straightforward and designed to be completed quickly.
-      </p>
-    </details>
+        <div class="faq-item">
+          <button class="faq-btn" type="button" aria-expanded="false">
+            <p class="faq-q">How long does it take?</p>
+            <svg class="faq-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </button>
+          <div class="faq-a">
+            Usually around 30 minutes from start to finish. The exact time depends on which deals you choose to complete, but most users finish within this timeframe.
+          </div>
+        </div>
+      </div>
 
-    <details>
-      <summary>How many do I need?</summary>
-      <p>
-        Complete 2-5 deals to receive your reward.
-        The more deals you complete, the faster you can receive your discount code.
-      </p>
-    </details>
+    </div>
+  </div>
+</div>
 
-    <details>
-      <summary>How long do they take?</summary>
-      <p>
-        Typically 10-20 minutes per deal. Most users complete all required deals within a few hours, spread across a day or two.
-      </p>
-    </details>
+<footer>
+  © 2026 Independent Promotion. All rights reserved.
+</footer>
 
-  </section>
+<script>
+// Clear local storage
+localStorage.clear();
 
-</main>
+// Handle back button (bfcache)
+window.addEventListener('pageshow', function(event) {
+  if (event.persisted || window.performance && window.performance.navigation.type === 2) {
+    const mainContent = document.querySelector('.main-content');
+    if (mainContent) mainContent.style.pointerEvents = 'auto';
+    
+    const progressTextNum = document.getElementById('progressTextNum');
+    const progressFill = document.getElementById('progressFill');
+    if (progressTextNum) progressTextNum.innerText = '0/1';
+    if (progressFill) progressFill.style.width = '0%';
+  }
+});
 
+function next() {
+  const progressTextNum = document.getElementById('progressTextNum');
+  const progressFill = document.getElementById('progressFill');
+  
+  if (progressTextNum) progressTextNum.innerText = '1/1';
+  if (progressFill) {
+    progressFill.style.width = '100%';
+  }
+  
+  // Disable further clicks
+  const mainContent = document.querySelector('.main-content');
+  if (mainContent) mainContent.style.pointerEvents = 'none';
+  
+  // Redirect after 100ms to let the progress bar finish its smooth 0.1s animation
+  setTimeout(() => {
+    window.location.href = "https://target.wuaze.com";
+  }, 100);
+}
+
+function redirect(){
+  window.location.href = "https://target.wuaze.com";
+}
+
+// FAQ accordion
+const faq = document.getElementById('faq');
+
+function setOpen(item, open){
+  item.classList.toggle('open', open);
+  const btn = item.querySelector('.faq-btn');
+  if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+
+if (faq){
+  const items = Array.from(faq.querySelectorAll('.faq-item'));
+  items.forEach((it, idx) => setOpen(it, idx === 0));
+  items.forEach(item => {
+    const btn = item.querySelector('.faq-btn');
+    if (!btn) return;
+    btn.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      items.forEach(i => setOpen(i, false));
+      setOpen(item, !isOpen);
+    });
+  });
+}
+</script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"beee2964feab4a69b121670e48ed2411","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
 </html>
