@@ -1,11 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Victoria's Secret Exclusive Offer | MyPerks</title>
-  <meta name="description" content="Claim Your $750 Victoria's Secret Discount Today!">
+  <title>Costco Exclusive Offer | MyPerks</title>
+  <meta name="description" content="Claim Your $500 Costco
+Discount Today!">
   <meta name="theme-color" content="#ffffff">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,11 +21,9 @@
     }
 
     :root {
-      --vs-pink: #E6007E;
-      --vs-dark-pink: #B80065;
-      --vs-soft-pink: #FCE8F3;
-      --vs-border-pink: #F7C6E0;
-      --vs-black: #181818;
+      --costco-red: #E31837;
+      --costco-blue: #005DAA;
+      --costco-dark-blue: #003B70;
       --text-dark: #202124;
       --text-muted: #777b83;
       --border: #eeeeef;
@@ -77,20 +77,39 @@
       left: 0;
       right: 0;
       height: 4px;
-      background: linear-gradient(90deg, var(--vs-black), var(--vs-pink));
+      background: var(--costco-red);
     }
 
-    /* Victoria's Secret logo */
-    .vs-logo {
-      display: block;
-      width: 225px;
-      height: 95px;
-      object-fit: contain;
-      margin: 0 auto 20px;
+    /* Costco-inspired wordmark */
+.costco-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 285px;
+  height: 135px;
+  margin: 0 auto 23px;
+  white-space: nowrap;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: italic;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+}
+    
+    .costco-word {
+      color: var(--costco-red);
+      font-size: 35px;
     }
 
+    .wholesale-word {
+      color: var(--costco-blue);
+      font-size: 13px;
+      letter-spacing: -.4px;
+      align-self: center;
+      margin-top: 18px;
+    }
     .eyebrow {
-      color: var(--vs-pink);
+      color: var(--costco-blue);
       font-size: 10px;
       font-weight: 850;
       letter-spacing: 2.1px;
@@ -99,15 +118,15 @@
 
     h1 {
       color: var(--text-dark);
-      font-size: 34px;
+      font-size: 36px;
       font-weight: 850;
-      line-height: 1.15;
-      letter-spacing: -1.4px;
+      line-height: 1.13;
+      letter-spacing: -1.6px;
       margin-bottom: 13px;
     }
 
     h1 span {
-      color: var(--vs-pink);
+      color: var(--costco-blue);
     }
 
     .desktop-break {
@@ -137,8 +156,8 @@
     }
 
     .reward-card:hover {
-      border-color: var(--vs-border-pink);
-      box-shadow: 0 5px 16px rgba(230, 0, 126, 0.08);
+      border-color: #c9c9c9;
+      box-shadow: 0 5px 16px rgba(0, 0, 0, 0.06);
     }
 
     .gift-box {
@@ -148,8 +167,8 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      color: var(--vs-pink);
-      background: var(--vs-soft-pink);
+      color: var(--costco-blue);
+      background: #eaf2f9;
       border-radius: 13px;
     }
 
@@ -172,7 +191,7 @@
     }
 
     .reward-copy b {
-      color: var(--vs-pink);
+      color: var(--costco-blue);
       font-weight: 800;
     }
 
@@ -181,6 +200,14 @@
       flex-shrink: 0;
     }
 
+    /* costco-inspired wordmark */
+.costco-logo {
+  display: block;
+  width: 213.75px;
+  height: 101.25px;
+  object-fit: contain;
+  margin: 0 auto 23px;
+}
     /* Continue button */
     .continue-button {
       position: relative;
@@ -190,7 +217,7 @@
       align-items: center;
       justify-content: center;
       gap: 11px;
-      background: linear-gradient(135deg, #F00A88, var(--vs-pink));
+      background: linear-gradient(135deg, #0067B9, #005DAA);
       color: #ffffff;
       border: 0;
       border-radius: 13px;
@@ -198,7 +225,7 @@
       font-size: 14px;
       font-weight: 800;
       letter-spacing: .1px;
-      box-shadow: 0 6px 15px rgba(230, 0, 126, 0.24);
+      box-shadow: 0 6px 15px rgba(0, 93, 170, 0.22);
       transition:
         transform .2s ease,
         box-shadow .2s ease,
@@ -206,9 +233,9 @@
     }
 
     .continue-button:hover {
-      background: linear-gradient(135deg, var(--vs-pink), var(--vs-dark-pink));
+      background: linear-gradient(135deg, #005DAA, #003B70);
       transform: translateY(-2px);
-      box-shadow: 0 9px 21px rgba(230, 0, 126, 0.32);
+      box-shadow: 0 9px 21px rgba(0, 93, 170, 0.28);
     }
 
     .continue-button:active {
@@ -217,7 +244,7 @@
     }
 
     .continue-button:focus-visible {
-      outline: 3px solid rgba(230, 0, 126, .35);
+      outline: 3px solid rgba(0, 93, 170, .35);
       outline-offset: 4px;
     }
 
@@ -301,9 +328,9 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: var(--vs-soft-pink);
-      color: var(--vs-pink);
-      border: 1px solid var(--vs-border-pink);
+      background: #edf4fa;
+      color: var(--costco-blue);
+      border: 1px solid #d5e5f2;
       border-radius: 50%;
       font-size: 15px;
       font-weight: 850;
@@ -318,6 +345,7 @@
       font-size: 10px;
       line-height: 1.7;
     }
+
 
     /* Frequently asked questions */
     .faq-section {
@@ -362,7 +390,7 @@
       top: 50%;
       right: 3px;
       transform: translateY(-50%);
-      color: var(--vs-pink);
+      color: var(--costco-blue);
       font-size: 21px;
       font-weight: 500;
       transition: transform .2s ease;
@@ -397,8 +425,8 @@
       }
 
       h1 {
-        font-size: 31px;
-        letter-spacing: -1.2px;
+        font-size: 33px;
+        letter-spacing: -1.35px;
       }
     }
 
@@ -409,7 +437,7 @@
       }
 
       h1 {
-        font-size: 27px;
+        font-size: 29px;
       }
 
       .desktop-break {
@@ -438,16 +466,16 @@
   <main class="offer-page">
     <section class="offer-card" aria-labelledby="offer-title">
 
-      <img
-        class="vs-logo"
-        src="https://images.seeklogo.com/logo-png/50/1/victorias-secret-logo-png_seeklogo-502843.png"
-        alt="Victoria's Secret logo"
-      >
-
-      <p class="eyebrow">VICTORIA'S SECRET DIGITAL REWARD</p>
+ <img
+  class="costco-logo"
+  src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Costco_Wholesale_logo_2010-10-26.svg/1280px-Costco_Wholesale_logo_2010-10-26.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+  alt="costco logo"
+>
+      <p class="eyebrow">COSTCO DIGITAL REWARD</p>
 
       <h1 id="offer-title">
-        Claim Your <span>$750</span><br class="desktop-break">Victoria's Secret<br class="desktop-break">Discount Today!
+        Claim Your <span>$750</span>
+        Costco<br class="desktop-break">Discount Today!
       </h1>
 
       <p class="subtitle">
@@ -470,7 +498,7 @@
         </div>
 
         <div class="reward-copy">
-          <strong>Victoria's Secret Digital Reward</strong>
+          <strong>Costco Digital Reward</strong>
           <span>Reward Value <b>$750</b></span>
         </div>
 
@@ -485,7 +513,7 @@
       </div>
 
       <a class="continue-button"
-        href="https://linkthem.net/?offer_id=2409&aff_id=181591">
+        href="https://giftclick.org/?offer_id=1322&aff_id=181591">
 
         Continue to Next Step
 
